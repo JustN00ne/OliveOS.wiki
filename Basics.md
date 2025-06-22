@@ -1,5 +1,5 @@
 
-## 🫒 The basics
+# 🫒 The basics
 
 The app file format is **.ox**, which stands for "*O*liveE*x*ecutable". Its a ZIP disguised as this custom format.
 
